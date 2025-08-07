@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScriptテスト</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <script src="js/script.js" defer></script>
+    <!-- 設問① -->
+    <div class="ques">
+        <p class="q">設問①:入力と表示</p>
+    </div>
+    <p>好きな言葉を入力してね</p>
+    <textarea id="textbox"></textarea>
+    <button id="btn_1">表示</button>
+    <p>表示エリア</p>
+    <div id="showingArea"></div>
+    
+    <!-- 設問② -->
+    <div class="ques">
+        <p class="q">設問②:背景色の変更</p>
+        <button id="btn_2">背景色を変更する</button>
+    </div>
+
+    <!-- 設問③ -->
+    <div class="ques">
+        <p class="q">設問③:ハイライトの切り替え</p>
+        大人といふものは侘しいものだ。<span class="span">愛し合っていても、用心して、他人行儀を守らなければならぬ。</span>
+        なぜ、用心深くしなければならぬのだろう。その答は、なんでもない。見事に裏切られて、赤恥をかいた事が多すぎたからである。
+        人は、あてにならない、という発見は、青年の大人に移行する第一課である。<span class="span">大人とは、裏切られた青年の姿である。</span>太宰治『津軽』
+
+        <button id="btn_3">ハイライト</button>
+    </div>
+
+    <!-- 設問④ -->
+    <div class="ques">
+        <p class="q">設問④:テーブルへの追加、設問⑤:削除機能</p>
+    </div>
+
+    <table class="myTable" border="1">
+        <h3>あなたの人生や考え方に影響を与えた人物を3名入力してください。<br>※下部入力エリアに入力し表示を押すと表に追加されます。</h3>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+    </table>
+    <p class="p_4"><入力エリア></p>
+    <textarea class="textarea_4"></textarea>
+    <button class="btn_4">表示</button>
+    <span class="span_4_1">表示回数</span><span class="span_4_2">0</span><span class="span_4_3">回</span>
+
+
+    <!-- 設問⑥ -->
+    <div class="ques">
+        <p class="q">設問⑥:テストデータ制限</p>
+        <table class="myTable_6" border="1">
+            <h3>あなたの人生や考え方に影響を与えた人物を3名入力してください。<br>※下部入力エリアに入力し表示を押すと表に追加されます。</h3>
+        </table>
+        <p class="p_6"><入力エリア></p>
+        <textarea class="textarea_6"></textarea>
+        <button class="btn_6">表示</button>
+        <span class="span_6_1">表示回数</span><span class="span_6_2">0</span><span class="span_6_3">回</span>
+    </div>
+
+        <!-- 設問⑦ -->
+    <div class="ques">
+        <p class="q">設問⑦:ループ表示</p>
+    </div>
+
+
+</body>
+</html>
